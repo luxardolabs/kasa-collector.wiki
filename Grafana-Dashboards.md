@@ -4,7 +4,7 @@ After collecting data with Kasa Collector, you can visualize it using prebuilt G
 
 ### [Kasa Collector - Device Details](https://grafana.com/grafana/dashboards/22015) - 22015
 
-The Kasa Collector Device Details overviews connected smart devices and plugs, focusing on their state, software version, and network connectivity. The device table shows key details such as device names, models, firmware versions, and current on/off status. A second panel lists individual plugs on power strips, showing their state and usage duration. A real-time graph at the bottom tracks each device's signal strength over time. You can filter the dashboard by device, plug, and time zone using the dropdown menus at the top.
+The Device Details overviews connected smart devices and plugs, focusing on their state, software version, and network connectivity. The device table shows key details such as device names, models, firmware versions, and current on/off status. A second panel lists individual plugs on power strips, showing their state and usage duration. A real-time graph at the bottom tracks each device's signal strength over time. You can filter the dashboard by device, plug, and time zone using the dropdown menus at the top.
 
 ![Device Details Dashboard](https://labs.lux4rd0.com/wp-content/uploads/2024/10/kasa_collector-device_details.png)
 
