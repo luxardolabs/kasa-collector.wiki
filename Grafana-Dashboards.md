@@ -8,6 +8,8 @@ After collecting data with Kasa Collector, you can visualize it using prebuilt G
 
 ### [Kasa Collector - Energy (By Device)](https://grafana.com/grafana/dashboards/14772) - 14772
 
+The Energy dashboard provides panels representing Power, Watt-Hours, Current, and Voltage. Measurements are at the top for total combined information (and voltage average) and rows for both devices and plugs (as part of power strips). You can use the device and plug dropdown menus at the top of the dashboard to filter on each. If you choose a single device that happens to be a power strip, only the plugs for that power strip will be shown in the Plugs dropdown.
+
 ![Device Dashboard](https://labs.lux4rd0.com/wp-content/uploads/2021/07/kasa_collector-energy_by_device.jpg)
 
 ### [Kasa Collector - Energy (By Measurement)](https://grafana.com/grafana/dashboards/14762) - 14762
