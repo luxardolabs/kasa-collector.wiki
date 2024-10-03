@@ -2,7 +2,7 @@ After collecting data with Kasa Collector, you can visualize it using prebuilt G
 
 ## Available Dashboards
 
-### Kasa Collector - Device Details
+### [Kasa Collector - Device Details](https://grafana.com/grafana/dashboards/22015) - 22015
 
 ![Device Details Dashboard](https://labs.lux4rd0.com/wp-content/uploads/2024/10/kasa_collector-device_details.png)
 
@@ -14,15 +14,12 @@ After collecting data with Kasa Collector, you can visualize it using prebuilt G
 
 ![Energy (By Measurement) Dashboard](https://labs.lux4rd0.com/wp-content/uploads/2021/07/kasa_collector-energy_by_measurement.jpg)
 
-### Kasa Collector - Energy (By Time)
+### [Kasa Collector - Energy (By Time)](https://grafana.com/grafana/dashboards/22014) - 22014
 
 ![Energy (By Time) Dashboard](https://labs.lux4rd0.com/wp-content/uploads/2024/10/kasa_collector-energy_by_time.png)
 
-### Kasa Collector - Status
+### [Kasa Collector - Status](https://grafana.com/grafana/dashboards/22015) - 22015
 
 ![Status Dashboard](https://labs.lux4rd0.com/wp-content/uploads/2024/10/kasa_collector-status.png)
-
-
-
 
 For detailed setup, please follow the instructions in the Grafana [datasource documentation](https://docs.influxdata.com/influxdb/v2/tools/grafana/?t=InfluxQL#configure-your-influxdb-connection).
